@@ -216,7 +216,7 @@ main {
 }
 /* Section - Skills Info --------------------------------------------------------*/
 
-.about_panel--skills {
+.about_panel--skills { 
     grid-area: skills;
     width: 100%;
     min-width: 0;
@@ -236,6 +236,39 @@ main {
 .skilltree {
     position: relative;
     box-sizing: border-box;
+    width: 100%;
+    max-width: 520px;
+    margin-inline: auto;
+    overflow: hidden;
+}
+
+@media (max-width: 800px) {
+    .about_panel--skills {
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .skilltree {
+        width: min(100%, 360px);
+        max-width: 100%;
+        aspect-ratio: 1;
+        height: auto;
+        margin-inline: auto;
+    }
+
+    .skilltree canvas,
+    .skilltree svg,
+    .skilltree > * {
+        display: block;
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+
+    .skilltree canvas,
+    .skilltree svg {
+        width: 100% !important;
+        height: 100% !important;
+    }
 }
 
 /* Section - Inventory Info --------------------------------------------------------*/
