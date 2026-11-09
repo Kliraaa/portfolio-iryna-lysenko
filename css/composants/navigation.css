@@ -33,7 +33,7 @@ body {
 
 /* Logo Image */
 .nav_logo img {
-    width: 3rem;
+    width: 2.5rem;
     height: auto;
     transition: transform 260ms ease;
     transform-origin: center;
