@@ -8,6 +8,13 @@
     src: url("../assets/typos/BAHNSCHRIFT.ttf") format("truetype");
     font-display: swap;
 }
+@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
+.pinyon-script-regular {
+  font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
 
 *,
 *::before,

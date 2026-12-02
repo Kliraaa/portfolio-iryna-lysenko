@@ -1,216 +1,299 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
+  <head>
     <!-- Métadonnées et ressources principales de la page -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Iryna Lysenko, artiste et créatrice de contenu.">
-    <link rel="icon" type="image/x-icon" href="./assets/images/logo-2026/bw_circle-svg.svg">
-    <link rel="preload" href="./assets/images/thumbnails/self-portrait.webp" as="image" fetchpriority="high">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio de Iryna Lysenko, artiste et créatrice de contenu."
+    />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="./assets/images/logo-2026/bw_circle-svg.svg"
+    />
+    <link
+      rel="preload"
+      href="./assets/images/thumbnails/self-portrait.webp"
+      as="image"
+      fetchpriority="high"
+    />
     <title>Portfolio - Iryna Lysenko</title>
     <!-- Feuilles de style -->
-     
-    <link rel="stylesheet" href="./css/variables.css">
-    
-    <link rel="stylesheet" href="./css/base.css">
-    <link rel="stylesheet" href="./css/layout.css">
- 
-    <link rel="stylesheet" href="./css/composants/navigation.css">
-    <link rel="stylesheet" href="./css/composants/project-card.css">
-    <link rel="stylesheet" href="./css/composants/modale.css">
+
+    <link rel="stylesheet" href="./css/variables.css" />
+
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+
+    <link rel="stylesheet" href="./css/composants/navigation.css" />
+    <link rel="stylesheet" href="./css/composants/project-card.css" />
+    <link rel="stylesheet" href="./css/composants/modale.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
+    </style>
     <!-- Scripts et bibliothèques -->
     <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.1.2/chart.umd.js"></script> -->
     <script src="./js/data.js" defer></script>
     <script src="./js/composants/carte-projet.js" defer></script>
     <script src="./js/main.js" defer></script>
     <script src="./js/composants/competences.js" defer></script>
-</head>
-<body>
+  </head>
+  <body>
     <!-- En-tête et navigation principale -->
     <header>
-        <div class="nav_logo">
-            <a href="index.html">
-                <img src="./assets/images/logo-2026/logo_lys-white-svg.svg" alt="Logo" />
-            </a>
-            <h3 class="nav_logo_text">Iryna Lysenko</h3>
-        </div>
-        <nav class="nav">
-            <ul class="nav_info">
-                <li class="nav_link"><a href="#creations">Créations</a></li>
-                <li class="nav_link"><a href="#about">À propos</a></li>
-                <li class="nav_link"><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+      <div class="nav_logo">
+        <a href="index.html">
+          <img
+            src="./assets/images/logo-2026/logo_lys-white-svg.svg"
+            alt="Logo"
+          />
+        </a>
+        <h3 class="nav_logo_text">Iryna Lysenko</h3>
+      </div>
+      <nav class="nav">
+        <ul class="nav_info">
+          <li class="nav_link"><a href="#creations">Créations</a></li>
+          <li class="nav_link"><a href="#about">À propos</a></li>
+          <li class="nav_link"><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </header>
     <!-- Contenu principal du portfolio -->
-    <main> 
-        <!-- Hero section -->
-        <!-- Section héro / présentation -->
-        <section class="hero">       
-            <!-- Présentation principale -->
-            <div class="hero_text">
-                <h1 class="hero_title">Iryna</h1>
-                <h1 class="hero_title">Lysenko</h1>
-                <p class="hero_subtitle">Animatrice 2D/3D · Caméraman · Monteuse · Designer Graphique </p>
-            </div>
-            <div class="hero_image_container">
-                <img class="hero_image" src="./assets/images/self-portrait.webp" alt="Iryna Lysenko Autoportrait"/>
-            </div>
-            <!--Placeholder pour rubain qui bouge-->
-        </section>
-        <!-- Galerie des créations et projets -->
-        <!-- Section créations / projets -->
-        <section class="creations">
-            <h2 id="creations" class="creations_title">Créations</h2> 
-            <!-- Cartes des projets générées dynamiquement -->
-            <div class="projects__grid">
-                <!-- Les cartes des projets seront insérées ici -->
-            </div>
-        </section>
-        <!-- Profil, compétences et outils utilisés -->
-        <!-- Section à propos / compétences / inventaire -->
-        <section class="about">
-            <div id="about" class="about_title">
-                <h2>personnage.exe</h2>
-            </div>
-            <!-- Contenu de présentation personnelle -->
-            <div class="about_content">
-                <div class="about_left_column">
-                    <!-- Bloc identité -->
-                    <div class="about_panel--player">
-                        <p class="about_label">Joueur</p>
-                        <h2 class="about_name">Iryna</h2>
-                        <h2 class="about_name--accent">Lysenko</h2>
-                        
-                    </div>
-
-                    <!-- Bloc profil MBTI -->
-                    <div class="about_panel--mbti">
-                        <p class="about_label">Profil MBTI</p>
-                        <h2 class="about_mbti">ENFP-T</h2>
-                        <h2 class="about_mbti--accent">Inspirateur</h2>
-                        <ul class="mbti_traits">
-                            <li>Enthousiasme authentique</li>
-                            <li>Regard sincère sur soi-même</li>
-                            <li>Expressive émotionnellement</li>
-                        </ul>
-                    </div>
-
-                    <!-- Bloc objectif professionnel -->
-                    <div class="about_panel--quest">
-                        <p class="about_label">Quête</p>
-                        <p>
-                            À la recherche d'une opportunité en agence créative, je souhaite intégrer une équipe de production publicitaire en tant que créatrice visuel / monteuse. Mon objectif est d'allier mes acquis techniques en tournage et animation 2D/3D à ma sensibilité interdisciplinaire pour concevoir des campagnes immersives et impactantes.
-                        </p>
-                    </div>
-                    <!-- Bloc réalisations -->
-                    <div class="about_panel--achievements">
-                        <p class="about_label">Accomplissements</p>
-                        <ul class="achievements_list">
-                            <li>2 mentions dans le concours de <a href="https://fondationsoutienartslaval.com/boursier/lysenko-iryna/" target="_blank">Fondation de soutien aux Arts de Laval</a></li>
-                            <li>Tutrice en Techniques d'intégration multimedia au Collège Montmorency</li>
-                            <li>Expérience bénévole en tournage d'emission de télévision "De la terre à la table" Saison 7: <a href="https://matv.ca/episodes/marche-au-pas-maraicher/" target="_blank">épisode 3</a> et <a href="https://matv.ca/episodes/vignoble-du-domaine-saint-georges/" target="_blank">épisode 5</a></li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Bloc compétences -->
-                <aside class="about_panel about_panel--skills" aria-label="Compétences">
-                    <p class="about_label">Compétences</p>
-                    <div class="skilltree">
-                        <canvas id="radarChart" width="700" height="300"></canvas>
-                    </div>
-                </aside>
-
-                <!-- Bloc inventaire logiciel -->
-                <article class="about_panel about_panel--inventory">
-                    <p class="about_label">Inventaire</p>
-                    <div class="inventory_grid" aria-label="Inventaire des logiciels">
-                        <div class="inventory_case">
-                            <p class="inventory_case__category">MOTION</p>
-                            <img src="./assets/icones/adobe-after-effects.png" alt="Adobe After Effects" />
-                            <p class="inventory_case__name">After Effects</p>
-                        </div>
-                        <div class="inventory_case">
-                            <p class="inventory_case__category">GRAPHISME</p>
-                            <img src="./assets/icones/adobe-illustrator.png" alt="Adobe Illustrator" />
-                            <p class="inventory_case__name">Illustrator</p>
-                        </div>
-                        <div class="inventory_case">
-                            <p class="inventory_case__category">IMAGE</p>
-                            <img src="./assets/icones/adobe-photoshop.png" alt="Adobe Photoshop" />
-                            <p class="inventory_case__name">Photoshop</p>
-                        </div>
-                        <div class="inventory_case">
-                            <p class="inventory_case__category">MONTAGE</p>
-                            <img src="./assets/icones/davinci-resolve.png" alt="DaVinci Resolve" />
-                            <p class="inventory_case__name">DaVinci Resolve</p>
-                        </div>
-                        <div class="inventory_case">
-                            <p class="inventory_case__category">UI</p>
-                            <img src="./assets/icones/figma.png" alt="Figma" />
-                            <p class="inventory_case__name">Figma</p>
-                        </div>
-                        <div class="inventory_case">
-                            <p class="inventory_case__category">GAME DEV</p>
-                            <img src="./assets/icones/godot.png" alt="Godot" />
-                            <p class="inventory_case__name">Godot</p>
-                        </div>
-                        <div class="inventory_case">
-                            <p class="inventory_case__category">3D</p>
-                            <img src="./assets/icones/maya.png" alt="Autodesk Maya" />
-                            <p class="inventory_case__name">Maya</p>
-                        </div>
-                        <div class="inventory_case">
-                            <p class="inventory_case__category">MOTEUR</p>
-                            <img src="./assets/icones/unity.png" alt="Unity" />
-                            <p class="inventory_case__name">Unity</p>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-        <!-- Section contact -->
-        <div id="contact" class="contact">
-            <div class="contact_title">
-                    <p class="contact_label">Contact</p>
-                    <h2 class="contact_header">Collaborons</h2>
-                    <h2 class="contact_header--accent">ensemble</h2>
-            </div>
-            <div class="contact_info">
-                <div class="contact_info_element">
-                    <p>Courriel</p>
-                    <a href="mailto:lysenko.iryna75@gmail.com">lysenko.iryna75@gmail.com</a>
-                </div>
-                <div class="contact_info_element">
-                    <p>Téléphone</p>
-                    <a href="tel:+14505616159">+1 450 561 6159</a>
-                </div>
-                <div class="contact_info_element">
-                    <p>Behance</p>
-                    <a href="https://www.behance.net/irynalysenko75" target="_blank" rel="noopener noreferrer">behance.net/irynalysenko75</a>
-                </div>
-                <div class="contact_info_element">
-                    <p>LinkedIn</p>
-                    <a href="https://www.linkedin.com/in/iryna-lysenko-multimedia/" target="_blank" rel="noopener noreferrer">linkedin.com/in/iryna-lysenko-multimedia/</a>
-                </div>
-            </div>
+    <main>
+      <!-- Hero section -->
+      <!-- Section héro / présentation -->
+      <section class="hero">
+        <!-- Présentation principale -->
+        <div class="hero_text">
+          <h2 class="portfolio_title">Portfolio</h2>
+          <h1 class="hero_title">Iryna</h1>
+          <h1 class="hero_title">Lysenko</h1>
+          <p class="hero_subtitle">
+            Animatrice 2D/3D · Caméraman · Monteuse · Designer Graphique
+          </p>
         </div>
+        <div class="hero_image_container">
+          <img
+            class="hero_image"
+            src="./assets/images/self-portrait.webp"
+            alt="Iryna Lysenko Autoportrait"
+          />
+        </div>
+        <!--Placeholder pour rubain qui bouge-->
+      </section>
+      <!-- Galerie des créations et projets -->
+      <!-- Section créations / projets -->
+      <section class="creations">
+        <h2 id="creations" class="creations_title">Créations</h2>
+        <!-- Cartes des projets générées dynamiquement -->
+        <div class="projects__grid">
+          <!-- Les cartes des projets seront insérées ici -->
+        </div>
+      </section>
+      <!-- Profil, compétences et outils utilisés -->
+      <!-- Section à propos / compétences / inventaire -->
+      <section class="about">
+        <div id="about" class="about_title">
+          <h2>personnage.exe</h2>
+        </div>
+        <!-- Contenu de présentation personnelle -->
+        <div class="about_content">
+          <div class="about_left_column">
+            <!-- Bloc identité -->
+            <div class="about_panel--player">
+              <p class="about_label">Joueur</p>
+              <h2 class="about_name">Iryna</h2>
+              <h2 class="about_name--accent">Lysenko</h2>
+            </div>
+
+            <!-- Bloc profil MBTI -->
+            <div class="about_panel--mbti">
+              <p class="about_label">Profil MBTI</p>
+              <h2 class="about_mbti">ENFP-T</h2>
+              <h2 class="about_mbti--accent">Inspirateur</h2>
+              <ul class="mbti_traits">
+                <li>Enthousiasme authentique</li>
+                <li>Regard sincère sur soi-même</li>
+                <li>Expressive émotionnellement</li>
+              </ul>
+            </div>
+
+            <!-- Bloc objectif professionnel -->
+            <div class="about_panel--quest">
+              <p class="about_label">Quête</p>
+              <p>
+                À la recherche d'une opportunité en agence créative, je souhaite
+                intégrer une équipe de production publicitaire en tant que
+                créatrice visuel / monteuse. Mon objectif est d'allier mes
+                acquis techniques en tournage et animation 2D/3D à ma
+                sensibilité interdisciplinaire pour concevoir des campagnes
+                immersives et impactantes.
+              </p>
+            </div>
+            <!-- Bloc réalisations -->
+            <div class="about_panel--achievements">
+              <p class="about_label">Accomplissements</p>
+              <ul class="achievements_list">
+                <li>
+                  2 mentions dans le concours de
+                  <a
+                    href="https://fondationsoutienartslaval.com/boursier/lysenko-iryna/"
+                    target="_blank"
+                    >Fondation de soutien aux Arts de Laval</a
+                  >
+                </li>
+                <li>
+                  Tutrice en Techniques d'intégration multimedia au Collège
+                  Montmorency
+                </li>
+                <li>
+                  Expérience bénévole en tournage d'emission de télévision "De
+                  la terre à la table" Saison 7:
+                  <a
+                    href="https://matv.ca/episodes/marche-au-pas-maraicher/"
+                    target="_blank"
+                    >épisode 3</a
+                  >
+                  et
+                  <a
+                    href="https://matv.ca/episodes/vignoble-du-domaine-saint-georges/"
+                    target="_blank"
+                    >épisode 5</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Bloc compétences -->
+          <aside
+            class="about_panel about_panel--skills"
+            aria-label="Compétences"
+          >
+            <p class="about_label">Compétences</p>
+            <div class="skilltree">
+              <canvas id="radarChart" width="700" height="300"></canvas>
+            </div>
+          </aside>
+
+          <!-- Bloc inventaire logiciel -->
+          <article class="about_panel about_panel--inventory">
+            <p class="about_label">Inventaire</p>
+            <div class="inventory_grid" aria-label="Inventaire des logiciels">
+              <div class="inventory_case">
+                <p class="inventory_case__category">MOTION</p>
+                <img
+                  src="./assets/icones/adobe-after-effects.png"
+                  alt="Adobe After Effects"
+                />
+                <p class="inventory_case__name">After Effects</p>
+              </div>
+              <div class="inventory_case">
+                <p class="inventory_case__category">GRAPHISME</p>
+                <img
+                  src="./assets/icones/adobe-illustrator.png"
+                  alt="Adobe Illustrator"
+                />
+                <p class="inventory_case__name">Illustrator</p>
+              </div>
+              <div class="inventory_case">
+                <p class="inventory_case__category">IMAGE</p>
+                <img
+                  src="./assets/icones/adobe-photoshop.png"
+                  alt="Adobe Photoshop"
+                />
+                <p class="inventory_case__name">Photoshop</p>
+              </div>
+              <div class="inventory_case">
+                <p class="inventory_case__category">MONTAGE</p>
+                <img
+                  src="./assets/icones/davinci-resolve.png"
+                  alt="DaVinci Resolve"
+                />
+                <p class="inventory_case__name">DaVinci Resolve</p>
+              </div>
+              <div class="inventory_case">
+                <p class="inventory_case__category">UI</p>
+                <img src="./assets/icones/figma.png" alt="Figma" />
+                <p class="inventory_case__name">Figma</p>
+              </div>
+              <div class="inventory_case">
+                <p class="inventory_case__category">GAME DEV</p>
+                <img src="./assets/icones/godot.png" alt="Godot" />
+                <p class="inventory_case__name">Godot</p>
+              </div>
+              <div class="inventory_case">
+                <p class="inventory_case__category">3D</p>
+                <img src="./assets/icones/maya.png" alt="Autodesk Maya" />
+                <p class="inventory_case__name">Maya</p>
+              </div>
+              <div class="inventory_case">
+                <p class="inventory_case__category">MOTEUR</p>
+                <img src="./assets/icones/unity.png" alt="Unity" />
+                <p class="inventory_case__name">Unity</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- Section contact -->
+      <div id="contact" class="contact">
+        <div class="contact_title">
+          <p class="contact_label">Contact</p>
+          <h2 class="contact_header">Collaborons</h2>
+          <h2 class="contact_header--accent">ensemble</h2>
+        </div>
+        <div class="contact_info">
+          <div class="contact_info_element">
+            <p>Courriel</p>
+            <a href="mailto:lysenko.iryna75@gmail.com"
+              >lysenko.iryna75@gmail.com</a
+            >
+          </div>
+          <div class="contact_info_element">
+            <p>Téléphone</p>
+            <a href="tel:+14505616159">+1 450 561 6159</a>
+          </div>
+          <div class="contact_info_element">
+            <p>Behance</p>
+            <a
+              href="https://www.behance.net/irynalysenko75"
+              target="_blank"
+              rel="noopener noreferrer"
+              >behance.net/irynalysenko75</a
+            >
+          </div>
+          <div class="contact_info_element">
+            <p>LinkedIn</p>
+            <a
+              href="https://www.linkedin.com/in/iryna-lysenko-multimedia/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >linkedin.com/in/iryna-lysenko-multimedia/</a
+            >
+          </div>
+        </div>
+      </div>
     </main>
     <!-- footer -->
-    <footer class="nav_footer"> 
-         <div class="nav_footer_logo">
-            <a href="index.html">
-                <img src="./assets/images/logo-2026/logo_lys-white-png.png" alt="Logo"/>
-            </a>
-        </div>
-        <nav class="nav">
-            <ul class="nav_info">
-                <li class="nav_link"><a href="#creations">Créations</a></li>
-                <li class="nav_link"><a href="#about">À propos</a></li>
-                <li class="nav_link"><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+    <footer class="nav_footer">
+      <div class="nav_footer_logo">
+        <a href="index.html">
+          <img
+            src="./assets/images/logo-2026/logo_lys-white-png.png"
+            alt="Logo"
+          />
+        </a>
+      </div>
+      <nav class="nav">
+        <ul class="nav_info">
+          <li class="nav_link"><a href="#creations">Créations</a></li>
+          <li class="nav_link"><a href="#about">À propos</a></li>
+          <li class="nav_link"><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </footer>
-</body>
-</html>  
+  </body>
+</html>

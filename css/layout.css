@@ -9,6 +9,7 @@ main {
   gap: 3.75rem;
   padding-block: 0 4rem;
 }
+@import url("https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap");
 /* Hero Section --------------------------------------------------------*/
 .hero {
   position: relative;
@@ -52,6 +53,15 @@ main {
   gap: 0.8rem;
   padding: clamp(2.5rem, 6vw, 6rem);
   padding-bottom: 9rem;
+}
+
+.portfolio_title { 
+  font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: clamp(2rem, 10vw, 5.5rem);
+  line-height: 0.72;
+  letter-spacing: 0.02em;
 }
 .hero_title {
   font-family: "Vogue", "Georgia", serif;
